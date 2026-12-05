@@ -1,0 +1,627 @@
+{
+  "source": "국토교통부 전국 버스정류장 위치정보(공공데이터포털 15067528, 정보수집일 2026-11-09, 이용허락 제한 없음) + OpenStreetMap Nominatim(© OpenStreetMap contributors, ODbL)",
+  "verified": 0,
+  "stops": {
+    "1-01": {
+      "lat": 37.550182,
+      "lon": 127.042099,
+      "verified": false,
+      "method": "nominatim",
+      "ref": "Nominatim '뚝섬유수지 공영주차장' → node/13890054547 뚝섬유수지 공영주차장",
+      "approx": true
+    },
+    "1-02": {
+      "lat": 37.556865,
+      "lon": 127.043247,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-902 한양대역 (SEB103000513)",
+      "approx": true
+    },
+    "1-03": {
+      "lat": 37.561364,
+      "lon": 127.037133,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-302 왕십리광장.왕십리역4번출구 (SEB103000292)"
+    },
+    "1-04": {
+      "lat": 37.560724,
+      "lon": 127.034687,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-135 왕십리역10번출구 (SEB103000036)"
+    },
+    "1-05": {
+      "lat": 37.557492,
+      "lon": 127.033912,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-516 무학여고 (SEB103900065)",
+      "approx": true
+    },
+    "1-06": {
+      "lat": 37.553761,
+      "lon": 127.033439,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-139 응봉동주민센터 (SEB103000040)",
+      "approx": true
+    },
+    "1-07": {
+      "lat": 37.552196,
+      "lon": 127.025643,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-775 벽산하이피아상가앞 (SEB103900160)"
+    },
+    "1-08": {
+      "lat": 37.552657,
+      "lon": 127.024679,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-602 e편한세상금호117동 (SEB103900131)"
+    },
+    "1-09": {
+      "lat": 37.553483,
+      "lon": 127.021876,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-879 e편한세상금호109동 (SEB103900267)"
+    },
+    "1-10": {
+      "lat": 37.554728,
+      "lon": 127.020812,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-811 금호1가동주민센터 (SEB103900185)"
+    },
+    "1-11": {
+      "lat": 37.555192,
+      "lon": 127.024604,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-591 논골.e편한세상금호114동 (SEB103900124)"
+    },
+    "1-12": {
+      "lat": 37.55195,
+      "lon": 127.025945,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-815 벽산하이피아상가 (SEB103900181)",
+      "approx": true
+    },
+    "1-13": {
+      "lat": 37.553399,
+      "lon": 127.033501,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-138 응봉동주민센터 (SEB103000039)",
+      "approx": true
+    },
+    "1-14": {
+      "lat": 37.557855,
+      "lon": 127.034232,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-131 무학여고앞 (SEB103000032)",
+      "approx": true
+    },
+    "1-15": {
+      "lat": 37.560793,
+      "lon": 127.037912,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-897 왕십리역6-1번출구 (SEB103900281)"
+    },
+    "1-16": {
+      "lat": 37.556996,
+      "lon": 127.043138,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-130 한양대정문앞 (SEB103000031)",
+      "approx": true
+    },
+    "1-17": {
+      "lat": 37.550508,
+      "lon": 127.043963,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-186 성동교남단.서울숲리버포레 (SEB103000087)"
+    },
+    "1-18": {
+      "lat": 37.547696,
+      "lon": 127.045506,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-236 뚝섬역8번출구 (SEB103000134)"
+    },
+    "1-19": {
+      "lat": 37.546482,
+      "lon": 127.049272,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-238 뚝섬역5번출구 (SEB103000136)"
+    },
+    "1-20": {
+      "lat": 37.54356,
+      "lon": 127.056691,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-862 성수역3번출구 (SEB103900233)",
+      "approx": true
+    },
+    "1-21": {
+      "lat": 37.539511,
+      "lon": 127.052845,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-198 성원중.성수2가제1동주민센터 (SEB103000099)",
+      "approx": true
+    },
+    "1-22": {
+      "lat": 37.540917,
+      "lon": 127.048175,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-246 경일초등학교앞 (SEB103000144)",
+      "approx": true
+    },
+    "1-23": {
+      "lat": 37.542958,
+      "lon": 127.044692,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-177 서울숲역2번출구 (SEB103000078)"
+    },
+    "1-24": {
+      "lat": 37.546072,
+      "lon": 127.044896,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-179 성동구민종합체육센터 (SEB103000080)",
+      "approx": true
+    },
+    "1-25": {
+      "lat": 37.550182,
+      "lon": 127.042099,
+      "verified": false,
+      "method": "nominatim",
+      "ref": "Nominatim '뚝섬유수지 공영주차장' → node/13890054547 뚝섬유수지 공영주차장 (기점과 같은 곳)",
+      "approx": true
+    },
+    "2-01": {
+      "lat": 37.563037,
+      "lon": 127.055703,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 1번 동그라미 (1692,555) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-02": {
+      "lat": 37.562084,
+      "lon": 127.055567,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 2번 동그라미 (1685,624) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-03": {
+      "lat": 37.563797,
+      "lon": 127.053218,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 3번 동그라미 (1564,500) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-04": {
+      "lat": 37.564543,
+      "lon": 127.054053,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 4번 동그라미 (1607,446) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-05": {
+      "lat": 37.567256,
+      "lon": 127.052519,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 06-158 답십리역.동부시장 (SEB105000072)"
+    },
+    "2-06": {
+      "lat": 37.570207,
+      "lon": 127.047505,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-217 신답역 (SEB103000118)",
+      "approx": true
+    },
+    "2-07": {
+      "lat": 37.565582,
+      "lon": 127.042325,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-117 마장역 (SEB103000018)",
+      "approx": true
+    },
+    "2-08": {
+      "lat": 37.567323,
+      "lon": 127.044574,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-116 마장동주민센터 (SEB103000017)",
+      "approx": true
+    },
+    "2-09": {
+      "lat": 37.561306,
+      "lon": 127.048688,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-227 사근동하이츠아파트앞 (SEB103000126)",
+      "approx": true
+    },
+    "2-10": {
+      "lat": 37.560815,
+      "lon": 127.04565,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-228 사근동주민센터 (SEB103000127)",
+      "approx": true
+    },
+    "2-11": {
+      "lat": 37.558525,
+      "lon": 127.040647,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-128 한양대앞 (SEB103000029)",
+      "approx": true
+    },
+    "2-12": {
+      "lat": 37.561364,
+      "lon": 127.037133,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-302 왕십리광장.왕십리역4번출구 (SEB103000292) (1노선 3번과 같은 곳)"
+    },
+    "2-13": {
+      "lat": 37.564694,
+      "lon": 127.028681,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-102 상왕십리역 (SEB103000005)",
+      "approx": true
+    },
+    "2-14": {
+      "lat": 37.56663,
+      "lon": 127.023678,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-104 왕십리교회 (SEB103000007)"
+    },
+    "2-15": {
+      "lat": 37.567617,
+      "lon": 127.024642,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-108 왕십리도선동주민센터 (SEB103000010)",
+      "approx": true
+    },
+    "2-16": {
+      "lat": 37.567093,
+      "lon": 127.027782,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-252 도선고등학교.꽃재교회 (SEB103000150)"
+    },
+    "2-17": {
+      "lat": 37.566495,
+      "lon": 127.033186,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-588 성동보건소 (SEB103900112)",
+      "approx": true
+    },
+    "2-18": {
+      "lat": 37.560793,
+      "lon": 127.037912,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-897 왕십리역6-1번출구 (SEB103900281) (1노선 15번과 같은 곳)"
+    },
+    "2-19": {
+      "lat": 37.558582,
+      "lon": 127.040967,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-127 한양대앞.한양시장 (SEB103000028)"
+    },
+    "2-20": {
+      "lat": 37.560933,
+      "lon": 127.045712,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-229 사근동주민센터 (SEB103000128)",
+      "approx": true
+    },
+    "2-21": {
+      "lat": 37.561201,
+      "lon": 127.048603,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-226 사근동하이츠아파트앞 (SEB103000125)",
+      "approx": true
+    },
+    "2-22": {
+      "lat": 37.567063,
+      "lon": 127.04464,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-298 마장동주민센터 (SEB105000455)",
+      "approx": true
+    },
+    "2-23": {
+      "lat": 37.569314,
+      "lon": 127.048053,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-267 용답휴식공원 (SEB103000165)",
+      "approx": true
+    },
+    "2-24": {
+      "lat": 37.565703,
+      "lon": 127.053946,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-218 용답동로데오거리.답십리역 (SEB103000119)",
+      "approx": true
+    },
+    "2-25": {
+      "lat": 37.564764,
+      "lon": 127.053509,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 25번 동그라미 (1579,430) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-26": {
+      "lat": 37.563838,
+      "lon": 127.052461,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 26번 동그라미 (1525,497) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-27": {
+      "lat": 37.561655,
+      "lon": 127.055373,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 27번 동그라미 (1675,655) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m)",
+      "approx": true
+    },
+    "2-28": {
+      "lat": 37.563037,
+      "lon": 127.055703,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_2_new.jpg 의 1번 동그라미 (1692,555) → 기준 정류장 6곳으로 맞춘 1차식(기준점 오차 최대 48m) (기점과 같은 곳)",
+      "approx": true
+    },
+    "3-01": {
+      "lat": 37.553845,
+      "lon": 127.0687,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_3_2025.jpg 의 1번 동그라미 (1318,493) → 기준 정류장 4곳으로 맞춘 1차식(기준점 오차 최대 104m)",
+      "approx": true
+    },
+    "3-02": {
+      "lat": 37.551135,
+      "lon": 127.067826,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-670 송정스마트헬스케어센터 (SEB103900099)"
+    },
+    "3-03": {
+      "lat": 37.548239,
+      "lon": 127.064337,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-213 성동세무서 (SEB103000114)"
+    },
+    "3-04": {
+      "lat": 37.549348,
+      "lon": 127.056837,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-211 제인병원 (SEB103000112)"
+    },
+    "3-05": {
+      "lat": 37.55123,
+      "lon": 127.050691,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-255 리버하우스 (SEB103000153)",
+      "approx": true
+    },
+    "3-06": {
+      "lat": 37.551748,
+      "lon": 127.046662,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-188 상원 (SEB103000089)",
+      "approx": true
+    },
+    "3-07": {
+      "lat": 37.556865,
+      "lon": 127.043247,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-902 한양대역 (SEB103000513) (1노선 2번과 같은 곳)",
+      "approx": true
+    },
+    "3-08": {
+      "lat": 37.561364,
+      "lon": 127.037133,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-302 왕십리광장.왕십리역4번출구 (SEB103000292) (1노선 3번과 같은 곳)"
+    },
+    "3-09": {
+      "lat": 37.559947,
+      "lon": 127.036192,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-133 왕십리역9번출구 (SEB103000034)",
+      "approx": true
+    },
+    "3-10": {
+      "lat": 37.556996,
+      "lon": 127.043138,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-130 한양대정문앞 (SEB103000031) (1노선 16번과 같은 곳)",
+      "approx": true
+    },
+    "3-11": {
+      "lat": 37.55144,
+      "lon": 127.04605,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-187 상원 (SEB103000088)",
+      "approx": true
+    },
+    "3-12": {
+      "lat": 37.5509,
+      "lon": 127.051006,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-254 리버하우스 (SEB103000152)",
+      "approx": true
+    },
+    "3-13": {
+      "lat": 37.549622,
+      "lon": 127.055392,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-210 성수2가3동주민센터 (SEB103000111)",
+      "approx": true
+    },
+    "3-14": {
+      "lat": 37.547764,
+      "lon": 127.064212,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_3_2025.jpg 의 14번 동그라미 (1177,732) → 기준 정류장 4곳으로 맞춘 1차식(기준점 오차 최대 104m)",
+      "approx": true
+    },
+    "3-15": {
+      "lat": 37.551135,
+      "lon": 127.067826,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-670 송정스마트헬스케어센터 (SEB103900099) (기점과 같은 곳)"
+    },
+    "3-16": {
+      "lat": 37.553845,
+      "lon": 127.0687,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_3_2025.jpg 의 1번 동그라미 (1318,493) → 기준 정류장 4곳으로 맞춘 1차식(기준점 오차 최대 104m) (기점과 같은 곳)",
+      "approx": true
+    },
+    "4-01": {
+      "lat": 37.560793,
+      "lon": 127.037912,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-897 왕십리역6-1번출구 (SEB103900281) (1노선 15번과 같은 곳)"
+    },
+    "4-02": {
+      "lat": 37.557079,
+      "lon": 127.028764,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-280 행당역 (SEB103000177)",
+      "approx": true
+    },
+    "4-03": {
+      "lat": 37.551458,
+      "lon": 127.025423,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-150 래미안하이리버아파트 (SEB103000051)"
+    },
+    "4-04": {
+      "lat": 37.54659,
+      "lon": 127.018652,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-787 금옥초등학교.금호대우아파트 (SEB105000466)",
+      "approx": true
+    },
+    "4-05": {
+      "lat": 37.54362,
+      "lon": 127.014848,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-161 옥수삼성아파트.래미안옥수리버젠 (SEB103000062)",
+      "approx": true
+    },
+    "4-06": {
+      "lat": 37.541425,
+      "lon": 127.011403,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_4_2025.jpg 의 6번 동그라미 (370,872) → 기준 정류장 4곳으로 맞춘 1차식(기준점 오차 최대 52m)",
+      "approx": true
+    },
+    "4-07": {
+      "lat": 37.543606,
+      "lon": 127.014019,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-801 옥수동주민센터.옥수동성당 (SEB103900169)"
+    },
+    "4-08": {
+      "lat": 37.546967,
+      "lon": 127.019892,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-157 금옥초등학교앞 (SEB103000058)",
+      "approx": true
+    },
+    "4-09": {
+      "lat": 37.552658,
+      "lon": 127.02528,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-539 벽산아파트정문 (SEB103900035)",
+      "approx": true
+    },
+    "4-10": {
+      "lat": 37.557001,
+      "lon": 127.029098,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-279 행당역 (SEB103000176)",
+      "approx": true
+    },
+    "4-11": {
+      "lat": 37.558524,
+      "lon": 127.035211,
+      "verified": false,
+      "method": "manual",
+      "ref": "구청 노선도 cts5108_img2_4_2025.jpg 의 11번 동그라미 (1125,265) → 기준 정류장 4곳으로 맞춘 1차식(기준점 오차 최대 52m)",
+      "approx": true
+    },
+    "4-12": {
+      "lat": 37.561843,
+      "lon": 127.037853,
+      "verified": false,
+      "method": "bus_stop_name",
+      "ref": "ARS 04-510 왕십리민자역사 (SEB103900116)"
+    }
+  }
+}
