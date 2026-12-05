@@ -1,0 +1,14 @@
+/* 구별 앱 안내·개인정보처리방침 공통 틀. 색·아랫단 무늬는 각 구 폴더 theme.css(docs/product/design_tokens.json 권고 시안 값). 관악 페이지(site/style.css)는 따로. */
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7;font-size:17px;color:var(--ink);background:var(--bg)}
+.band{background:var(--band);color:var(--band-text)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.band .wrap{padding-top:22px;padding-bottom:14px}
+.band h1{margin:0;font-size:26px;line-height:1.3;font-weight:var(--title-weight,800)}
+.band small{display:block;color:var(--band-text);opacity:.85;font-size:15px}
+.strip{height:14px}
+main.wrap{padding-top:8px;padding-bottom:60px}
+h2{font-size:20px;margin-top:32px;border-bottom:1px solid var(--border);padding-bottom:4px}
+.note{background:var(--note-bg);color:var(--ink);border-left:4px solid var(--accent);padding:10px 14px;margin:16px 0}
+a{color:var(--link)}
+small{color:var(--sub)}
