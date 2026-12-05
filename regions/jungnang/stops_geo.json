@@ -1,0 +1,27 @@
+{
+  "source": "국토교통부 전국 버스정류장 위치정보(공공데이터포털 15067528, 2026-11-09) + OpenStreetMap Nominatim(© OpenStreetMap contributors, ODbL)",
+  "verified": 0,
+  "stops": {
+    "1-01": {"lat": 37.606425, "lon": 127.093909, "verified": false, "method": "bus_stop_name", "ref": "ARS 07267·07268 '중랑구청' 가운데"},
+    "1-02": {"lat": 37.603233, "lon": 127.088072, "verified": false, "method": "bus_stop_name", "approx": true, "ref": "근처 ARS 07261·07262 '쌍용아파트.신내테크노타운앞' 가운데 — 노선도에서 표시 바로 옆에 '쌍용아파트'·'신내테크노타운'"},
+    "1-03": {"lat": 37.601608, "lon": 127.080814, "verified": false, "method": "bus_stop_name", "ref": "ARS 07255·07256 '중화역2번출구.중화1동주민센터' 가운데"},
+    "1-04": {"lat": 37.601525, "lon": 127.076885, "verified": false, "method": "bus_stop_name", "ref": "ARS 07251·07252 '중화2동주민센터' 가운데"},
+    "1-05": {"lat": 37.609901, "lon": 127.07611, "verified": false, "method": "bus_stop_name", "ref": "ARS 07385·07386 '묵2동주민센터' 가운데"},
+    "1-06": {"lat": 37.608977, "lon": 127.073671, "verified": false, "method": "nominatim", "approx": true, "ref": "근처 OSM way/370287192 '서울묵현초등학교' — 노선도에서 표시 바로 동쪽에 '묵현초등학교'"},
+    "1-07": {"lat": 37.600361, "lon": 127.073783, "verified": false, "method": "bus_stop_name", "ref": "ARS 07316·07427 '중화2동체육공원' 가운데"},
+    "1-08": {"lat": 37.595713, "lon": 127.072975, "verified": false, "method": "nominatim", "approx": true, "ref": "근처 OSM way/1093614319 '초동 어린이공원' — 노선도에서 표시 바로 남동쪽에 '초동 어린이공원'"},
+    "1-09": {"lat": 37.593851, "lon": 127.072578, "verified": false, "method": "bus_stop_name", "ref": "ARS 07320·07321 '중랑세무서' 가운데"},
+    "1-10": {"lat": 37.589413, "lon": 127.074294, "verified": false, "method": "bus_stop_name", "approx": true, "ref": "근처 ARS 07146·07147 '중랑초등학교' 가운데 — 노선도에서 표시 바로 남쪽에 '중랑초등학교'"},
+    "1-11": {"lat": 37.591647, "lon": 127.081088, "verified": false, "method": "bus_stop_name", "ref": "ARS 07151 '상봉2동주민센터'"},
+    "1-12": {"lat": 37.592134, "lon": 127.083799, "verified": false, "method": "bus_stop_name", "ref": "ARS 07152·07153 '중랑구시설관리공단' 가운데"},
+    "1-13": {"lat": 37.586765, "lon": 127.083844, "verified": false, "method": "bus_stop_name", "approx": true, "ref": "근처 ARS 07234·07235 '면목마젤란아파트' 가운데 — 노선도에서 표시 바로 위·아래에 '면목마젤란21아파트'"},
+    "1-14": {"lat": 37.582238, "lon": 127.084103, "verified": false, "method": "nominatim", "approx": true, "ref": "시설 OSM way/1139079777 '중랑구보훈회관'"},
+    "1-15": {"lat": 37.579647, "lon": 127.087651, "verified": false, "method": "bus_stop_name", "ref": "ARS 07180 '제2방정환교육지원센터.면목시장'"},
+    "1-16": {"lat": 37.584755, "lon": 127.094165, "verified": false, "method": "bus_stop_name", "ref": "ARS 07198 '중화중학교,중랑구가족센터'"},
+    "1-17": {"lat": 37.592151, "lon": 127.093415, "verified": false, "method": "bus_stop_name", "ref": "ARS 07310·07311 '망우3동주민센터.혜원여중고후문' 가운데"},
+    "1-18": {"lat": 37.598356, "lon": 127.091627, "verified": false, "method": "nominatim", "approx": true, "ref": "시설 OSM node/9836290697 '중랑아트센터'"},
+    "1-19": {"lat": 37.597364, "lon": 127.088628, "verified": false, "method": "bus_stop_name", "ref": "ARS 07132 '중랑구방정환교육지원센터'"},
+    "1-20": {"lat": 37.604206, "lon": 127.096048, "verified": false, "method": "nominatim", "approx": true, "ref": "시설 OSM way/1055814787 '원광장애인종합복지관'"},
+    "1-21": {"lat": 37.606425, "lon": 127.093909, "verified": false, "method": "bus_stop_name", "ref": "ARS 07267·07268 '중랑구청' 가운데"}
+  }
+}
