@@ -1,0 +1,258 @@
+{
+  "source": "OpenStreetMap contributors (ODbL), 2026-11-26 + 카카오·네이버 거리뷰 확인 2026-12-02",
+  "verified": 29,
+  "stops": {
+    "1-01": {
+      "lat": 37.46686,
+      "lon": 126.930013,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666326"
+    },
+    "1-02": {
+      "lat": 37.467577,
+      "lon": 126.92599,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666327"
+    },
+    "1-03": {
+      "lat": 37.469086,
+      "lon": 126.924529,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666330 자리)"
+    },
+    "1-04": {
+      "lat": 37.469835,
+      "lon": 126.923673,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666332 자리)"
+    },
+    "1-05": {
+      "lat": 37.470315,
+      "lon": 126.92099,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666334 자리)"
+    },
+    "1-06": {
+      "lat": 37.46974,
+      "lon": 126.91993,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666335 자리)"
+    },
+    "1-07": {
+      "lat": 37.466719,
+      "lon": 126.920237,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666337 자리)"
+    },
+    "1-08": {
+      "lat": 37.465333,
+      "lon": 126.919555,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666339 자리)"
+    },
+    "1-09": {
+      "lat": 37.462785,
+      "lon": 126.917849,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666342"
+    },
+    "1-10": {
+      "lat": 37.462896,
+      "lon": 126.915611,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666349 자리)"
+    },
+    "1-11": {
+      "lat": 37.463592,
+      "lon": 126.914431,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666350 자리)"
+    },
+    "1-12": {
+      "lat": 37.462799,
+      "lon": 126.915561,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666348 자리)"
+    },
+    "1-13": {
+      "lat": 37.462121,
+      "lon": 126.916539,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666343 자리)"
+    },
+    "1-14": {
+      "lat": 37.462786,
+      "lon": 126.918185,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666341 자리)"
+    },
+    "1-15": {
+      "lat": 37.465245,
+      "lon": 126.919746,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666340 자리)"
+    },
+    "1-16": {
+      "lat": 37.466675,
+      "lon": 126.920455,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666338 자리)"
+    },
+    "1-17": {
+      "lat": 37.469476,
+      "lon": 126.920199,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666336 자리)"
+    },
+    "1-18": {
+      "lat": 37.470153,
+      "lon": 126.921293,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666333 자리)"
+    },
+    "1-19": {
+      "lat": 37.469815,
+      "lon": 126.923537,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666331 자리)"
+    },
+    "1-20": {
+      "lat": 37.468949,
+      "lon": 126.924541,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666329 자리)"
+    },
+    "1-21": {
+      "lat": 37.467469,
+      "lon": 126.926056,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666328"
+    },
+    "1-22": {
+      "lat": 37.46686,
+      "lon": 126.930013,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666326"
+    },
+    "2-01": {
+      "lat": 37.471198,
+      "lon": 126.973515,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666351 자리)"
+    },
+    "2-02": {
+      "lat": 37.472752,
+      "lon": 126.974068,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666352 자리)"
+    },
+    "2-03": {
+      "lat": 37.472889,
+      "lon": 126.975254,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666353 자리)"
+    },
+    "2-04": {
+      "lat": 37.474623,
+      "lon": 126.97653,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666362 자리)"
+    },
+    "2-05": {
+      "lat": 37.476507,
+      "lon": 126.978033,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py"
+    },
+    "2-06": {
+      "lat": 37.476452,
+      "lon": 126.980246,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666364 자리)"
+    },
+    "2-07": {
+      "lat": 37.475918,
+      "lon": 126.981417,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666365"
+    },
+    "2-08": {
+      "lat": 37.473756,
+      "lon": 126.980769,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666366 자리)"
+    },
+    "2-09": {
+      "lat": 37.473254,
+      "lon": 126.979285,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666367 자리)"
+    },
+    "2-10": {
+      "lat": 37.472644,
+      "lon": 126.977964,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666368 자리)"
+    },
+    "2-11": {
+      "lat": 37.474348,
+      "lon": 126.97705,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666369 자리)"
+    },
+    "2-12": {
+      "lat": 37.474713,
+      "lon": 126.976513,
+      "verified": false,
+      "method": "osm",
+      "ref": "OSM node 13375666363"
+    },
+    "2-13": {
+      "lat": 37.472782,
+      "lon": 126.975016,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666354 자리)"
+    },
+    "2-14": {
+      "lat": 37.471198,
+      "lon": 126.973515,
+      "verified": true,
+      "method": "manual",
+      "ref": "tools/build_stops_geo.py (OSM node 13375666351 자리)"
+    }
+  }
+}
