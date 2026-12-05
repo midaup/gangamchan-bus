@@ -1,0 +1,3 @@
+/* 성동 — 하늘 지붕 · 분홍 체크(docs/product/design_tokens.json seongdong A). 명암비: 머리 글자 10.1 · 링크 8.2 · 보조 7.1 */
+:root{--band:#6CCBE0;--band-text:#111111;--title-weight:900;--bg:#F3F8FA;--ink:#111111;--sub:#4A5560;--border:#D5E3E8;--link:#8E1553;--note-bg:#FCE3EF;--accent:#C92D7A}
+.strip{background:conic-gradient(#D9418C 25%,#FFFFFF 0 50%,#D9418C 0 75%,#FFFFFF 0) 0 0/14px 14px}
