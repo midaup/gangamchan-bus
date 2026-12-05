@@ -1,0 +1,2414 @@
+{
+  "schemaVersion": 2,
+  "region": {
+    "id": "yongsan",
+    "name": "용산구",
+    "busName": "문화시설 셔틀버스",
+    "riders": "동 주민센터·보건소, 구립 문화·예술·체육·교육·복지시설 이용자",
+    "fare": "무료",
+    "hoursText": "평일 08:00~18:10",
+    "infoUrl": "https://www.yongsan.go.kr/portal/main/contents.do?menuNo=200998",
+    "officialApp": null,
+    "center": {
+      "lat": 37.5354,
+      "lon": 126.9781
+    }
+  },
+  "dataDate": "2025-12-26",
+  "fetchedAt": "2026-12-04",
+  "timezone": "Asia/Seoul",
+  "source": {
+    "name": "용산구청 누리집 '문화시설 셔틀버스' 노선도 및 시간표(그림 7장, 제작 2025. 12.)",
+    "url": "https://www.yongsan.go.kr/portal/main/contents.do?menuNo=200998",
+    "license": "누리집 게시 자료(공공누리 표시 없음). 시각·정류장 이름만 옮김",
+    "file": "data/raw/regions/yongsan/",
+    "files": [
+      "data/raw/regions/yongsan/20251226115126324_MJS414XG.jpg",
+      "data/raw/regions/yongsan/20251226115300860_GIJYRQU9.jpg",
+      "data/raw/regions/yongsan/20251226115311673_0H5E7PYY.jpg",
+      "data/raw/regions/yongsan/20251226115322466_HJGORS18.jpg",
+      "data/raw/regions/yongsan/20251226115333824_94T87BNW.jpg",
+      "data/raw/regions/yongsan/20251226115343911_S173QKHG.jpg",
+      "data/raw/regions/yongsan/20251226115356975_SFE2J50I.jpg"
+    ]
+  },
+  "routes": [
+    {
+      "id": "1",
+      "name": "1호차",
+      "title": "숙대역·후암동·용산2가동",
+      "shortName": "1",
+      "color": null,
+      "shape": "loop",
+      "note": "순환 · 하루 8회",
+      "loopMinutes": 50,
+      "directions": [],
+      "stops": [
+        {
+          "id": "1-01",
+          "seq": 1,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "origin",
+          "boardable": true,
+          "offset": 0
+        },
+        {
+          "id": "1-02",
+          "seq": 2,
+          "name": "삼각지역(11번 출구)",
+          "shortName": "삼각지역(11번 출구)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 5
+        },
+        {
+          "id": "1-03",
+          "seq": 3,
+          "name": "숙대역(5번 출구)",
+          "shortName": "숙대역",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 7
+        },
+        {
+          "id": "1-04",
+          "seq": 4,
+          "name": "남영동 주민센터",
+          "shortName": "남영동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 9
+        },
+        {
+          "id": "1-05",
+          "seq": 5,
+          "name": "후암동종점",
+          "shortName": "후암동종점",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 12
+        },
+        {
+          "id": "1-06",
+          "seq": 6,
+          "name": "후암동 주민센터",
+          "shortName": "후암동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 15
+        },
+        {
+          "id": "1-07",
+          "seq": 7,
+          "name": "센트레빌아스테리움",
+          "shortName": "센트레빌아스테리움",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 19
+        },
+        {
+          "id": "1-08",
+          "seq": 8,
+          "name": "후암삼거리",
+          "shortName": "후암삼거리",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 21
+        },
+        {
+          "id": "1-09",
+          "seq": 9,
+          "name": "남산도서관",
+          "shortName": "남산도서관",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 23
+        },
+        {
+          "id": "1-10",
+          "seq": 10,
+          "name": "용산2가동주민센터",
+          "shortName": "용산2가동주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 25
+        },
+        {
+          "id": "1-11",
+          "seq": 11,
+          "name": "기업은행(용산2가동)",
+          "shortName": "기업은행",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 27
+        },
+        {
+          "id": "1-12",
+          "seq": 12,
+          "name": "용암경로당",
+          "shortName": "용암경로당",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 28
+        },
+        {
+          "id": "1-13",
+          "seq": 13,
+          "name": "이태원2동주민센터",
+          "shortName": "이태원2동주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 35
+        },
+        {
+          "id": "1-14",
+          "seq": 14,
+          "name": "국군재정관리단 맞은편",
+          "shortName": "국군재정관리단 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 37
+        },
+        {
+          "id": "1-15",
+          "seq": 15,
+          "name": "해방촌입구",
+          "shortName": "해방촌입구",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 39
+        },
+        {
+          "id": "1-16",
+          "seq": 16,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "terminal",
+          "boardable": false,
+          "offset": 50
+        }
+      ],
+      "trips": [
+        {
+          "id": "wkd-01",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "08:00",
+            "08:05",
+            "08:07",
+            "08:09",
+            "08:12",
+            "08:15",
+            "08:19",
+            "08:21",
+            "08:23",
+            "08:25",
+            "08:27",
+            "08:28",
+            "08:35",
+            "08:37",
+            "08:39",
+            "08:50"
+          ]
+        },
+        {
+          "id": "wkd-02",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "09:05",
+            "09:10",
+            "09:12",
+            "09:14",
+            "09:17",
+            "09:20",
+            "09:24",
+            "09:26",
+            "09:28",
+            "09:30",
+            "09:32",
+            "09:33",
+            "09:40",
+            "09:42",
+            "09:44",
+            "09:55"
+          ]
+        },
+        {
+          "id": "wkd-03",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "10:15",
+            "10:20",
+            "10:22",
+            "10:24",
+            "10:27",
+            "10:30",
+            "10:34",
+            "10:36",
+            "10:38",
+            "10:40",
+            "10:42",
+            "10:43",
+            "10:50",
+            "10:52",
+            "10:54",
+            "11:05"
+          ]
+        },
+        {
+          "id": "wkd-04",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "11:20",
+            "11:25",
+            "11:27",
+            "11:29",
+            "11:32",
+            "11:35",
+            "11:39",
+            "11:41",
+            "11:43",
+            "11:45",
+            "11:47",
+            "11:48",
+            "11:55",
+            "11:57",
+            "11:59",
+            "12:10"
+          ]
+        },
+        {
+          "id": "wkd-05",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "13:30",
+            "13:35",
+            "13:37",
+            "13:39",
+            "13:42",
+            "13:45",
+            "13:49",
+            "13:51",
+            "13:53",
+            "13:55",
+            "13:57",
+            "13:58",
+            "14:05",
+            "14:07",
+            "14:09",
+            "14:20"
+          ]
+        },
+        {
+          "id": "wkd-06",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "14:40",
+            "14:45",
+            "14:47",
+            "14:49",
+            "14:52",
+            "14:55",
+            "14:59",
+            "15:01",
+            "15:03",
+            "15:05",
+            "15:07",
+            "15:08",
+            "15:15",
+            "15:17",
+            "15:19",
+            "15:30"
+          ]
+        },
+        {
+          "id": "wkd-07",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "15:50",
+            "15:55",
+            "15:57",
+            "15:59",
+            "16:02",
+            "16:05",
+            "16:09",
+            "16:11",
+            "16:13",
+            "16:15",
+            "16:17",
+            "16:18",
+            "16:25",
+            "16:27",
+            "16:29",
+            "16:40"
+          ]
+        },
+        {
+          "id": "wkd-08",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "17:00",
+            "17:05",
+            "17:07",
+            "17:09",
+            "17:12",
+            "17:15",
+            "17:19",
+            "17:21",
+            "17:23",
+            "17:25",
+            "17:27",
+            "17:28",
+            "17:35",
+            "17:37",
+            "17:39",
+            "17:50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "2호차",
+      "title": "청파동·효창동",
+      "shortName": "2",
+      "color": null,
+      "shape": "loop",
+      "note": "순환 · 하루 9회",
+      "loopMinutes": 45,
+      "directions": [],
+      "stops": [
+        {
+          "id": "2-01",
+          "seq": 1,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "origin",
+          "boardable": true,
+          "offset": 0
+        },
+        {
+          "id": "2-02",
+          "seq": 2,
+          "name": "삼각지역(11번 출구)",
+          "shortName": "삼각지역(11번 출구)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 5
+        },
+        {
+          "id": "2-03",
+          "seq": 3,
+          "name": "남영역 맞은편",
+          "shortName": "남영역 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 7
+        },
+        {
+          "id": "2-04",
+          "seq": 4,
+          "name": "청파동 주민센터",
+          "shortName": "청파동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 9
+        },
+        {
+          "id": "2-05",
+          "seq": 5,
+          "name": "청파동",
+          "shortName": "청파동",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 10
+        },
+        {
+          "id": "2-06",
+          "seq": 6,
+          "name": "청파노인복지센터",
+          "shortName": "청파노인복지센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 12
+        },
+        {
+          "id": "2-07",
+          "seq": 7,
+          "name": "배문중·고 앞",
+          "shortName": "배문중·고 앞",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 17
+        },
+        {
+          "id": "2-08",
+          "seq": 8,
+          "name": "청파초등학교",
+          "shortName": "청파초등학교",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 18
+        },
+        {
+          "id": "2-09",
+          "seq": 9,
+          "name": "용산노인전문요양원",
+          "shortName": "용산노인전문요양원",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 19
+        },
+        {
+          "id": "2-10",
+          "seq": 10,
+          "name": "대한노인회 중앙회",
+          "shortName": "대한노인회 중앙회",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 24
+        },
+        {
+          "id": "2-11",
+          "seq": 11,
+          "name": "효창동 주민센터",
+          "shortName": "효창동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 25
+        },
+        {
+          "id": "2-12",
+          "seq": 12,
+          "name": "청파치안센터",
+          "shortName": "청파치안센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 29
+        },
+        {
+          "id": "2-13",
+          "seq": 13,
+          "name": "남영역",
+          "shortName": "남영역",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 31
+        },
+        {
+          "id": "2-14",
+          "seq": 14,
+          "name": "삼각지역(어린이공원)",
+          "shortName": "삼각지역(어린이공원)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 33
+        },
+        {
+          "id": "2-15",
+          "seq": 15,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "terminal",
+          "boardable": false,
+          "offset": 45
+        }
+      ],
+      "trips": [
+        {
+          "id": "wkd-01",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "08:00",
+            "08:05",
+            "08:07",
+            "08:09",
+            "08:10",
+            "08:12",
+            "08:17",
+            "08:18",
+            "08:19",
+            "08:24",
+            "08:25",
+            "08:29",
+            "08:31",
+            "08:33",
+            "08:45"
+          ]
+        },
+        {
+          "id": "wkd-02",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "09:05",
+            "09:10",
+            "09:12",
+            "09:14",
+            "09:15",
+            "09:17",
+            "09:22",
+            "09:23",
+            "09:24",
+            "09:29",
+            "09:30",
+            "09:34",
+            "09:36",
+            "09:38",
+            "09:50"
+          ]
+        },
+        {
+          "id": "wkd-03",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "10:10",
+            "10:15",
+            "10:17",
+            "10:19",
+            "10:20",
+            "10:22",
+            "10:27",
+            "10:28",
+            "10:29",
+            "10:34",
+            "10:35",
+            "10:39",
+            "10:41",
+            "10:43",
+            "10:55"
+          ]
+        },
+        {
+          "id": "wkd-04",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "11:15",
+            "11:20",
+            "11:22",
+            "11:24",
+            "11:25",
+            "11:27",
+            "11:32",
+            "11:33",
+            "11:34",
+            "11:39",
+            "11:40",
+            "11:44",
+            "11:46",
+            "11:48",
+            "12:00"
+          ]
+        },
+        {
+          "id": "wkd-05",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "13:00",
+            "13:05",
+            "13:07",
+            "13:09",
+            "13:10",
+            "13:12",
+            "13:17",
+            "13:18",
+            "13:19",
+            "13:24",
+            "13:25",
+            "13:29",
+            "13:31",
+            "13:33",
+            "13:45"
+          ]
+        },
+        {
+          "id": "wkd-06",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "14:10",
+            "14:15",
+            "14:17",
+            "14:19",
+            "14:20",
+            "14:22",
+            "14:27",
+            "14:28",
+            "14:29",
+            "14:34",
+            "14:35",
+            "14:39",
+            "14:41",
+            "14:43",
+            "14:55"
+          ]
+        },
+        {
+          "id": "wkd-07",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "15:15",
+            "15:20",
+            "15:22",
+            "15:24",
+            "15:25",
+            "15:27",
+            "15:32",
+            "15:33",
+            "15:34",
+            "15:39",
+            "15:40",
+            "15:44",
+            "15:46",
+            "15:48",
+            "16:00"
+          ]
+        },
+        {
+          "id": "wkd-08",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "16:20",
+            "16:25",
+            "16:27",
+            "16:29",
+            "16:30",
+            "16:32",
+            "16:37",
+            "16:38",
+            "16:39",
+            "16:44",
+            "16:45",
+            "16:49",
+            "16:51",
+            "16:53",
+            "17:05"
+          ]
+        },
+        {
+          "id": "wkd-09",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "17:25",
+            "17:30",
+            "17:32",
+            "17:34",
+            "17:35",
+            "17:37",
+            "17:42",
+            "17:43",
+            "17:44",
+            "17:49",
+            "17:50",
+            "17:54",
+            "17:56",
+            "17:58",
+            "18:10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "3호차",
+      "title": "한남동·이태원1동·보광동",
+      "shortName": "3",
+      "color": null,
+      "shape": "loop",
+      "note": "순환 · 하루 9회",
+      "loopMinutes": 40,
+      "directions": [],
+      "stops": [
+        {
+          "id": "3-01",
+          "seq": 1,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "origin",
+          "boardable": true,
+          "offset": 0
+        },
+        {
+          "id": "3-02",
+          "seq": 2,
+          "name": "이태원초 수영장",
+          "shortName": "이태원초 수영장",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 2
+        },
+        {
+          "id": "3-03",
+          "seq": 3,
+          "name": "국군재정관리단",
+          "shortName": "국군재정관리단",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 4
+        },
+        {
+          "id": "3-04",
+          "seq": 4,
+          "name": "가야랑",
+          "shortName": "가야랑",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 6
+        },
+        {
+          "id": "3-05",
+          "seq": 5,
+          "name": "북한남 삼거리",
+          "shortName": "북한남 삼거리",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 10
+        },
+        {
+          "id": "3-06",
+          "seq": 6,
+          "name": "시립용산노인복지관",
+          "shortName": "시립용산노인복지관",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 14
+        },
+        {
+          "id": "3-07",
+          "seq": 7,
+          "name": "한남동 주민센터 입구",
+          "shortName": "한남동 주민센터 입구",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 18
+        },
+        {
+          "id": "3-08",
+          "seq": 8,
+          "name": "이태원1동 주민센터",
+          "shortName": "이태원1동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 24
+        },
+        {
+          "id": "3-09",
+          "seq": 9,
+          "name": "한국폴리텍대학",
+          "shortName": "한국폴리텍대학",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 25
+        },
+        {
+          "id": "3-10",
+          "seq": 10,
+          "name": "보광동 주민센터",
+          "shortName": "보광동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 28
+        },
+        {
+          "id": "3-11",
+          "seq": 11,
+          "name": "동빙고동 빗물펌프장",
+          "shortName": "동빙고동 빗물펌프장",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 30
+        },
+        {
+          "id": "3-12",
+          "seq": 12,
+          "name": "서빙고동 주민센터",
+          "shortName": "서빙고동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 31
+        },
+        {
+          "id": "3-13",
+          "seq": 13,
+          "name": "서빙고 초등학교",
+          "shortName": "서빙고 초등학교",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 33
+        },
+        {
+          "id": "3-14",
+          "seq": 14,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "terminal",
+          "boardable": false,
+          "offset": 40
+        }
+      ],
+      "trips": [
+        {
+          "id": "wkd-01",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "08:00",
+            "08:02",
+            "08:04",
+            "08:06",
+            "08:10",
+            "08:14",
+            "08:18",
+            "08:24",
+            "08:25",
+            "08:28",
+            "08:30",
+            "08:31",
+            "08:33",
+            "08:40"
+          ]
+        },
+        {
+          "id": "wkd-02",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "09:00",
+            "09:02",
+            "09:04",
+            "09:06",
+            "09:10",
+            "09:14",
+            "09:18",
+            "09:24",
+            "09:25",
+            "09:28",
+            "09:30",
+            "09:31",
+            "09:33",
+            "09:40"
+          ]
+        },
+        {
+          "id": "wkd-03",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "10:00",
+            "10:02",
+            "10:04",
+            "10:06",
+            "10:10",
+            "10:14",
+            "10:18",
+            "10:24",
+            "10:25",
+            "10:28",
+            "10:30",
+            "10:31",
+            "10:33",
+            "10:40"
+          ]
+        },
+        {
+          "id": "wkd-04",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "11:00",
+            "11:02",
+            "11:04",
+            "11:06",
+            "11:10",
+            "11:14",
+            "11:18",
+            "11:24",
+            "11:25",
+            "11:28",
+            "11:30",
+            "11:31",
+            "11:33",
+            "11:40"
+          ]
+        },
+        {
+          "id": "wkd-05",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "13:00",
+            "13:02",
+            "13:04",
+            "13:06",
+            "13:10",
+            "13:14",
+            "13:18",
+            "13:24",
+            "13:25",
+            "13:28",
+            "13:30",
+            "13:31",
+            "13:33",
+            "13:40"
+          ]
+        },
+        {
+          "id": "wkd-06",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "14:00",
+            "14:02",
+            "14:04",
+            "14:06",
+            "14:10",
+            "14:14",
+            "14:18",
+            "14:24",
+            "14:25",
+            "14:28",
+            "14:30",
+            "14:31",
+            "14:33",
+            "14:40"
+          ]
+        },
+        {
+          "id": "wkd-07",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "15:00",
+            "15:02",
+            "15:04",
+            "15:06",
+            "15:10",
+            "15:14",
+            "15:18",
+            "15:24",
+            "15:25",
+            "15:28",
+            "15:30",
+            "15:31",
+            "15:33",
+            "15:40"
+          ]
+        },
+        {
+          "id": "wkd-08",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "16:00",
+            "16:02",
+            "16:04",
+            "16:06",
+            "16:10",
+            "16:14",
+            "16:18",
+            "16:24",
+            "16:25",
+            "16:28",
+            "16:30",
+            "16:31",
+            "16:33",
+            "16:40"
+          ]
+        },
+        {
+          "id": "wkd-09",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "17:00",
+            "17:02",
+            "17:04",
+            "17:06",
+            "17:10",
+            "17:14",
+            "17:18",
+            "17:24",
+            "17:25",
+            "17:28",
+            "17:30",
+            "17:31",
+            "17:33",
+            "17:40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "4호차",
+      "title": "원효2동·이촌2동·한강로동",
+      "shortName": "4",
+      "color": null,
+      "shape": "loop",
+      "note": "순환 · 하루 7회",
+      "loopMinutes": 60,
+      "directions": [],
+      "stops": [
+        {
+          "id": "4-01",
+          "seq": 1,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "origin",
+          "boardable": true,
+          "offset": 0
+        },
+        {
+          "id": "4-02",
+          "seq": 2,
+          "name": "삼각지역(전쟁기념관)",
+          "shortName": "삼각지역(전쟁기념관)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 3
+        },
+        {
+          "id": "4-03",
+          "seq": 3,
+          "name": "용산 꿈나무 종합타운",
+          "shortName": "용산 꿈나무 종합타운",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 8
+        },
+        {
+          "id": "4-04",
+          "seq": 4,
+          "name": "도원동 삼성래미안아파트",
+          "shortName": "도원동 삼성래미안아파트",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 13
+        },
+        {
+          "id": "4-05",
+          "seq": 5,
+          "name": "용문동 새마을금고",
+          "shortName": "용문동 새마을금고",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 15
+        },
+        {
+          "id": "4-06",
+          "seq": 6,
+          "name": "신창제일교회 맞은편",
+          "shortName": "신창제일교회 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 17
+        },
+        {
+          "id": "4-07",
+          "seq": 7,
+          "name": "원효2동 주민센터(용산문화원) 맞은편",
+          "shortName": "원효2동 주민센터 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 19
+        },
+        {
+          "id": "4-08",
+          "seq": 8,
+          "name": "현대자동차 원효로사옥",
+          "shortName": "현대자동차 원효로사옥",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 21
+        },
+        {
+          "id": "4-09",
+          "seq": 9,
+          "name": "성촌공원",
+          "shortName": "성촌공원",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 23
+        },
+        {
+          "id": "4-10",
+          "seq": 10,
+          "name": "이촌2동 주민센터",
+          "shortName": "이촌2동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 26
+        },
+        {
+          "id": "4-11",
+          "seq": 11,
+          "name": "강변아파트",
+          "shortName": "강변아파트",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 28
+        },
+        {
+          "id": "4-12",
+          "seq": 12,
+          "name": "하이브(엘지유플러스)",
+          "shortName": "하이브",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 31
+        },
+        {
+          "id": "4-13",
+          "seq": 13,
+          "name": "용산역사박물관",
+          "shortName": "용산역사박물관",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 32
+        },
+        {
+          "id": "4-14",
+          "seq": 14,
+          "name": "용산세무서(용산시티파크) 맞은편",
+          "shortName": "용산세무서 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 33
+        },
+        {
+          "id": "4-15",
+          "seq": 15,
+          "name": "한강로동 주민센터",
+          "shortName": "한강로동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 37
+        },
+        {
+          "id": "4-16",
+          "seq": 16,
+          "name": "용산우체국",
+          "shortName": "용산우체국",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 38
+        },
+        {
+          "id": "4-17",
+          "seq": 17,
+          "name": "용산 꿈나무 종합타운 맞은편",
+          "shortName": "용산 꿈나무 종합타운 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 43
+        },
+        {
+          "id": "4-18",
+          "seq": 18,
+          "name": "남영역",
+          "shortName": "남영역",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 46
+        },
+        {
+          "id": "4-19",
+          "seq": 19,
+          "name": "삼각지역(어린이공원)",
+          "shortName": "삼각지역(어린이공원)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 48
+        },
+        {
+          "id": "4-20",
+          "seq": 20,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "terminal",
+          "boardable": false,
+          "offset": 60
+        }
+      ],
+      "trips": [
+        {
+          "id": "wkd-01",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "08:00",
+            "08:03",
+            "08:08",
+            "08:13",
+            "08:15",
+            "08:17",
+            "08:19",
+            "08:21",
+            "08:23",
+            "08:26",
+            "08:28",
+            "08:31",
+            "08:32",
+            "08:33",
+            "08:37",
+            "08:38",
+            "08:43",
+            "08:46",
+            "08:48",
+            "09:00"
+          ]
+        },
+        {
+          "id": "wkd-02",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "09:20",
+            "09:23",
+            "09:28",
+            "09:33",
+            "09:35",
+            "09:37",
+            "09:39",
+            "09:41",
+            "09:43",
+            "09:46",
+            "09:48",
+            "09:51",
+            "09:52",
+            "09:53",
+            "09:57",
+            "09:58",
+            "10:03",
+            "10:06",
+            "10:08",
+            "10:20"
+          ]
+        },
+        {
+          "id": "wkd-03",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "10:40",
+            "10:43",
+            "10:48",
+            "10:53",
+            "10:55",
+            "10:57",
+            "10:59",
+            "11:01",
+            "11:03",
+            "11:06",
+            "11:08",
+            "11:11",
+            "11:12",
+            "11:13",
+            "11:17",
+            "11:18",
+            "11:23",
+            "11:26",
+            "11:28",
+            "11:40"
+          ]
+        },
+        {
+          "id": "wkd-04",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "13:00",
+            "13:03",
+            "13:08",
+            "13:13",
+            "13:15",
+            "13:17",
+            "13:19",
+            "13:21",
+            "13:23",
+            "13:26",
+            "13:28",
+            "13:31",
+            "13:32",
+            "13:33",
+            "13:37",
+            "13:38",
+            "13:43",
+            "13:46",
+            "13:48",
+            "14:00"
+          ]
+        },
+        {
+          "id": "wkd-05",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "14:20",
+            "14:23",
+            "14:28",
+            "14:33",
+            "14:35",
+            "14:37",
+            "14:39",
+            "14:41",
+            "14:43",
+            "14:46",
+            "14:48",
+            "14:51",
+            "14:52",
+            "14:53",
+            "14:57",
+            "14:58",
+            "15:03",
+            "15:06",
+            "15:08",
+            "15:20"
+          ]
+        },
+        {
+          "id": "wkd-06",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "15:40",
+            "15:43",
+            "15:48",
+            "15:53",
+            "15:55",
+            "15:57",
+            "15:59",
+            "16:01",
+            "16:03",
+            "16:06",
+            "16:08",
+            "16:11",
+            "16:12",
+            "16:13",
+            "16:17",
+            "16:18",
+            "16:23",
+            "16:26",
+            "16:28",
+            "16:40"
+          ]
+        },
+        {
+          "id": "wkd-07",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "17:00",
+            "17:03",
+            "17:08",
+            "17:13",
+            "17:15",
+            "17:17",
+            "17:19",
+            "17:21",
+            "17:23",
+            "17:26",
+            "17:28",
+            "17:31",
+            "17:32",
+            "17:33",
+            "17:37",
+            "17:38",
+            "17:43",
+            "17:46",
+            "17:48",
+            "18:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "5호차",
+      "title": "원효2동·이촌1동·서빙고동",
+      "shortName": "5",
+      "color": null,
+      "shape": "loop",
+      "note": "순환 · 하루 7회",
+      "loopMinutes": 60,
+      "directions": [],
+      "stops": [
+        {
+          "id": "5-01",
+          "seq": 1,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "origin",
+          "boardable": true,
+          "offset": 0
+        },
+        {
+          "id": "5-02",
+          "seq": 2,
+          "name": "삼각지역(전쟁기념관)",
+          "shortName": "삼각지역(전쟁기념관)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 3
+        },
+        {
+          "id": "5-03",
+          "seq": 3,
+          "name": "용산 꿈나무 종합타운",
+          "shortName": "용산 꿈나무 종합타운",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 8
+        },
+        {
+          "id": "5-04",
+          "seq": 4,
+          "name": "용문동 새마을금고",
+          "shortName": "용문동 새마을금고",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 12
+        },
+        {
+          "id": "5-05",
+          "seq": 5,
+          "name": "신창제일교회 맞은편",
+          "shortName": "신창제일교회 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 14
+        },
+        {
+          "id": "5-06",
+          "seq": 6,
+          "name": "원효2동 주민센터(용산문화원) 맞은편",
+          "shortName": "원효2동 주민센터 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 16
+        },
+        {
+          "id": "5-07",
+          "seq": 7,
+          "name": "현대자동차 원효로사옥",
+          "shortName": "현대자동차 원효로사옥",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 19
+        },
+        {
+          "id": "5-08",
+          "seq": 8,
+          "name": "성촌공원",
+          "shortName": "성촌공원",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 21
+        },
+        {
+          "id": "5-09",
+          "seq": 9,
+          "name": "이촌2동 주민센터",
+          "shortName": "이촌2동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 23
+        },
+        {
+          "id": "5-10",
+          "seq": 10,
+          "name": "강변아파트",
+          "shortName": "강변아파트",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 25
+        },
+        {
+          "id": "5-11",
+          "seq": 11,
+          "name": "충신교회",
+          "shortName": "충신교회",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 29
+        },
+        {
+          "id": "5-12",
+          "seq": 12,
+          "name": "이촌1동 주민센터(청소년수련관) 맞은편",
+          "shortName": "이촌1동 주민센터 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 33
+        },
+        {
+          "id": "5-13",
+          "seq": 13,
+          "name": "금강아산병원",
+          "shortName": "금강아산병원",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 37
+        },
+        {
+          "id": "5-14",
+          "seq": 14,
+          "name": "신동아아파트",
+          "shortName": "신동아아파트",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 38
+        },
+        {
+          "id": "5-15",
+          "seq": 15,
+          "name": "동빙고동 빗물펌프장 맞은편",
+          "shortName": "동빙고동 빗물펌프장 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 41
+        },
+        {
+          "id": "5-16",
+          "seq": 16,
+          "name": "시립용산노인복지관",
+          "shortName": "시립용산노인복지관",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 49
+        },
+        {
+          "id": "5-17",
+          "seq": 17,
+          "name": "동빙고동 빗물펌프장",
+          "shortName": "동빙고동 빗물펌프장",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 53
+        },
+        {
+          "id": "5-18",
+          "seq": 18,
+          "name": "서빙고동 주민센터",
+          "shortName": "서빙고동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 54
+        },
+        {
+          "id": "5-19",
+          "seq": 19,
+          "name": "한강중학교",
+          "shortName": "한강중학교",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 55
+        },
+        {
+          "id": "5-20",
+          "seq": 20,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "terminal",
+          "boardable": false,
+          "offset": 60
+        }
+      ],
+      "trips": [
+        {
+          "id": "wkd-01",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "08:10",
+            "08:13",
+            "08:18",
+            "08:22",
+            "08:24",
+            "08:26",
+            "08:29",
+            "08:31",
+            "08:33",
+            "08:35",
+            "08:39",
+            "08:43",
+            "08:47",
+            "08:48",
+            "08:51",
+            "08:59",
+            "09:03",
+            "09:04",
+            "09:05",
+            "09:10"
+          ]
+        },
+        {
+          "id": "wkd-02",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "09:30",
+            "09:33",
+            "09:38",
+            "09:42",
+            "09:44",
+            "09:46",
+            "09:49",
+            "09:51",
+            "09:53",
+            "09:55",
+            "09:59",
+            "10:03",
+            "10:07",
+            "10:08",
+            "10:11",
+            "10:19",
+            "10:23",
+            "10:24",
+            "10:25",
+            "10:30"
+          ]
+        },
+        {
+          "id": "wkd-03",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "10:50",
+            "10:53",
+            "10:58",
+            "11:02",
+            "11:04",
+            "11:06",
+            "11:09",
+            "11:11",
+            "11:13",
+            "11:15",
+            "11:19",
+            "11:23",
+            "11:27",
+            "11:28",
+            "11:31",
+            "11:39",
+            "11:43",
+            "11:44",
+            "11:45",
+            "11:50"
+          ]
+        },
+        {
+          "id": "wkd-04",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "13:10",
+            "13:13",
+            "13:18",
+            "13:22",
+            "13:24",
+            "13:26",
+            "13:29",
+            "13:31",
+            "13:33",
+            "13:35",
+            "13:39",
+            "13:43",
+            "13:47",
+            "13:48",
+            "13:51",
+            "13:59",
+            "14:03",
+            "14:04",
+            "14:05",
+            "14:10"
+          ]
+        },
+        {
+          "id": "wkd-05",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "14:30",
+            "14:33",
+            "14:38",
+            "14:42",
+            "14:44",
+            "14:46",
+            "14:49",
+            "14:51",
+            "14:53",
+            "14:55",
+            "14:59",
+            "15:03",
+            "15:07",
+            "15:08",
+            "15:11",
+            "15:19",
+            "15:23",
+            "15:24",
+            "15:25",
+            "15:30"
+          ]
+        },
+        {
+          "id": "wkd-06",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "15:50",
+            "15:53",
+            "15:58",
+            "16:02",
+            "16:04",
+            "16:06",
+            "16:09",
+            "16:11",
+            "16:13",
+            "16:15",
+            "16:19",
+            "16:23",
+            "16:27",
+            "16:28",
+            "16:31",
+            "16:39",
+            "16:43",
+            "16:44",
+            "16:45",
+            "16:50"
+          ]
+        },
+        {
+          "id": "wkd-07",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "17:10",
+            "17:13",
+            "17:18",
+            "17:22",
+            "17:24",
+            "17:26",
+            "17:29",
+            "17:31",
+            "17:33",
+            "17:35",
+            "17:39",
+            "17:43",
+            "17:47",
+            "17:48",
+            "17:51",
+            "17:59",
+            "18:03",
+            "18:04",
+            "18:05",
+            "18:10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "6호차",
+      "title": "한남동·이촌1동·용문시장",
+      "shortName": "6",
+      "color": null,
+      "shape": "loop",
+      "note": "순환 · 하루 6회",
+      "loopMinutes": 70,
+      "directions": [],
+      "stops": [
+        {
+          "id": "6-01",
+          "seq": 1,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "origin",
+          "boardable": true,
+          "offset": 0
+        },
+        {
+          "id": "6-02",
+          "seq": 2,
+          "name": "한남동 주민센터",
+          "shortName": "한남동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 3
+        },
+        {
+          "id": "6-03",
+          "seq": 3,
+          "name": "리움미술관 맞은편",
+          "shortName": "리움미술관 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 4
+        },
+        {
+          "id": "6-04",
+          "seq": 4,
+          "name": "시립용산노인복지관",
+          "shortName": "시립용산노인복지관",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 10
+        },
+        {
+          "id": "6-05",
+          "seq": 5,
+          "name": "보광동주민센터 입구",
+          "shortName": "보광동주민센터 입구",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 13
+        },
+        {
+          "id": "6-06",
+          "seq": 6,
+          "name": "동빙고동 빗물펌프장",
+          "shortName": "동빙고동 빗물펌프장",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 14
+        },
+        {
+          "id": "6-07",
+          "seq": 7,
+          "name": "서빙고동 주민센터",
+          "shortName": "서빙고동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 15
+        },
+        {
+          "id": "6-08",
+          "seq": 8,
+          "name": "장애인커뮤니티센터",
+          "shortName": "장애인커뮤니티센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 18
+        },
+        {
+          "id": "6-09",
+          "seq": 9,
+          "name": "신동아아파트 맞은편",
+          "shortName": "신동아아파트 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 23
+        },
+        {
+          "id": "6-10",
+          "seq": 10,
+          "name": "금강아산병원 맞은편",
+          "shortName": "금강아산병원 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 24
+        },
+        {
+          "id": "6-11",
+          "seq": 11,
+          "name": "이촌1동 주민센터(청소년수련관)",
+          "shortName": "이촌1동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 26
+        },
+        {
+          "id": "6-12",
+          "seq": 12,
+          "name": "충신교회 맞은편",
+          "shortName": "충신교회 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 29
+        },
+        {
+          "id": "6-13",
+          "seq": 13,
+          "name": "강변아파트 맞은편",
+          "shortName": "강변아파트 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 33
+        },
+        {
+          "id": "6-14",
+          "seq": 14,
+          "name": "새남터 성지",
+          "shortName": "새남터 성지",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 34
+        },
+        {
+          "id": "6-15",
+          "seq": 15,
+          "name": "이촌2동주민센터 맞은편",
+          "shortName": "이촌2동주민센터 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 35
+        },
+        {
+          "id": "6-16",
+          "seq": 16,
+          "name": "성촌공원",
+          "shortName": "성촌공원",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 37
+        },
+        {
+          "id": "6-17",
+          "seq": 17,
+          "name": "청암동 강변삼성아파트",
+          "shortName": "청암동 강변삼성아파트",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 41
+        },
+        {
+          "id": "6-18",
+          "seq": 18,
+          "name": "원효2동 주민센터(용산문화원)",
+          "shortName": "원효2동 주민센터",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 42
+        },
+        {
+          "id": "6-19",
+          "seq": 19,
+          "name": "신창제일교회",
+          "shortName": "신창제일교회",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 44
+        },
+        {
+          "id": "6-20",
+          "seq": 20,
+          "name": "용문시장",
+          "shortName": "용문시장",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 46
+        },
+        {
+          "id": "6-21",
+          "seq": 21,
+          "name": "효창공원역",
+          "shortName": "효창공원역",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 48
+        },
+        {
+          "id": "6-22",
+          "seq": 22,
+          "name": "꿈나무 종합타운 맞은편",
+          "shortName": "꿈나무 종합타운 맞은편",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 51
+        },
+        {
+          "id": "6-23",
+          "seq": 23,
+          "name": "남영역",
+          "shortName": "남영역",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 54
+        },
+        {
+          "id": "6-24",
+          "seq": 24,
+          "name": "삼각지역(어린이공원)",
+          "shortName": "삼각지역(어린이공원)",
+          "direction": null,
+          "role": "stop",
+          "boardable": true,
+          "offset": 57
+        },
+        {
+          "id": "6-25",
+          "seq": 25,
+          "name": "용산구청",
+          "shortName": "용산구청",
+          "direction": null,
+          "role": "terminal",
+          "boardable": false,
+          "offset": 70
+        }
+      ],
+      "trips": [
+        {
+          "id": "wkd-01",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "08:00",
+            "08:03",
+            "08:04",
+            "08:10",
+            "08:13",
+            "08:14",
+            "08:15",
+            "08:18",
+            "08:23",
+            "08:24",
+            "08:26",
+            "08:29",
+            "08:33",
+            "08:34",
+            "08:35",
+            "08:37",
+            "08:41",
+            "08:42",
+            "08:44",
+            "08:46",
+            "08:48",
+            "08:51",
+            "08:54",
+            "08:57",
+            "09:10"
+          ]
+        },
+        {
+          "id": "wkd-02",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "09:30",
+            "09:33",
+            "09:34",
+            "09:40",
+            "09:43",
+            "09:44",
+            "09:45",
+            "09:48",
+            "09:53",
+            "09:54",
+            "09:56",
+            "09:59",
+            "10:03",
+            "10:04",
+            "10:05",
+            "10:07",
+            "10:11",
+            "10:12",
+            "10:14",
+            "10:16",
+            "10:18",
+            "10:21",
+            "10:24",
+            "10:27",
+            "10:40"
+          ]
+        },
+        {
+          "id": "wkd-03",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "11:00",
+            "11:03",
+            "11:04",
+            "11:10",
+            "11:13",
+            "11:14",
+            "11:15",
+            "11:18",
+            "11:23",
+            "11:24",
+            "11:26",
+            "11:29",
+            "11:33",
+            "11:34",
+            "11:35",
+            "11:37",
+            "11:41",
+            "11:42",
+            "11:44",
+            "11:46",
+            "11:48",
+            "11:51",
+            "11:54",
+            "11:57",
+            "12:10"
+          ]
+        },
+        {
+          "id": "wkd-04",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "13:30",
+            "13:33",
+            "13:34",
+            "13:40",
+            "13:43",
+            "13:44",
+            "13:45",
+            "13:48",
+            "13:53",
+            "13:54",
+            "13:56",
+            "13:59",
+            "14:03",
+            "14:04",
+            "14:05",
+            "14:07",
+            "14:11",
+            "14:12",
+            "14:14",
+            "14:16",
+            "14:18",
+            "14:21",
+            "14:24",
+            "14:27",
+            "14:40"
+          ]
+        },
+        {
+          "id": "wkd-05",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "15:00",
+            "15:03",
+            "15:04",
+            "15:10",
+            "15:13",
+            "15:14",
+            "15:15",
+            "15:18",
+            "15:23",
+            "15:24",
+            "15:26",
+            "15:29",
+            "15:33",
+            "15:34",
+            "15:35",
+            "15:37",
+            "15:41",
+            "15:42",
+            "15:44",
+            "15:46",
+            "15:48",
+            "15:51",
+            "15:54",
+            "15:57",
+            "16:10"
+          ]
+        },
+        {
+          "id": "wkd-06",
+          "days": [
+            "weekday"
+          ],
+          "times": [
+            "16:30",
+            "16:33",
+            "16:34",
+            "16:40",
+            "16:43",
+            "16:44",
+            "16:45",
+            "16:48",
+            "16:53",
+            "16:54",
+            "16:56",
+            "16:59",
+            "17:03",
+            "17:04",
+            "17:05",
+            "17:07",
+            "17:11",
+            "17:12",
+            "17:14",
+            "17:16",
+            "17:18",
+            "17:21",
+            "17:24",
+            "17:27",
+            "17:40"
+          ]
+        }
+      ]
+    }
+  ]
+}
