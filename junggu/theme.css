@@ -1,0 +1,6 @@
+/* 서울 중구 — 주홍 지붕 · 돌담 무늬 · 먹 글자(docs/product/design_tokens.json junggu A). 명암비: 머리 글자 6.0 · 링크 8.5 · 보조 7.1 */
+:root{--band:#C5161D;--band-text:#FFFFFF;--title-weight:300;--bg:#FAF7F0;--ink:#1C1A17;--sub:#5A534A;--border:#E6DECB;--link:#8E1B1B;--note-bg:#EADFC6;--accent:#C5161D}
+.strip{background:
+  repeating-linear-gradient(90deg,#8F8F8F 0 13px,#FFFFFF 13px 15px,#BDB8AC 15px 24px,#FFFFFF 24px 26px,#D2C696 26px 39px,#FFFFFF 39px 41px,#A9A9A9 41px 50px,#FFFFFF 50px 52px) 0 1px/100% 5px no-repeat,
+  repeating-linear-gradient(90deg,#6E6E6E 0 9px,#FFFFFF 9px 11px,#D2C696 11px 24px,#FFFFFF 24px 26px,#8F8F8F 26px 35px,#FFFFFF 35px 37px,#BDB8AC 37px 50px,#FFFFFF 50px 52px) 0 8px/100% 6px no-repeat,
+  #FFFFFF}
