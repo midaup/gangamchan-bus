@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "baseUrl": "https://midaup.github.io/gangamchan-bus/regions",
+  "regions": {
+    "gwanak": {
+      "dataDate": "2025-12-01",
+      "fetchedAt": "2026-11-24",
+      "routes": 2,
+      "trips": 43,
+      "timetableSha256": "da4babb97c514115736f571615d69d5550683af38550cbfcbae80d64ee7ae06a",
+      "geoSha256": "95459d291049ed27a0ae93616bc8648f9c2ea00537ee23be810652b7762049fc"
+    },
+    "junggu": {
+      "dataDate": "2026-04-20",
+      "fetchedAt": "2026-12-04",
+      "routes": 8,
+      "trips": 189,
+      "timetableSha256": "3c9506ebbba26ebb4a86760bd23e55fbed16d7b5453a828d3c908703a9139540",
+      "geoSha256": "b188b4ffb5d55745221faf5f56f5f6b72e8de5a8df2252592fb12e6ff8270429"
+    },
+    "jungnang": {
+      "dataDate": "2026-12-01",
+      "fetchedAt": "2026-12-04",
+      "routes": 1,
+      "trips": 25,
+      "timetableSha256": "743ded58c88e0c4c4177acef8da262ee0abb83835723b4bd432be340fc434764",
+      "geoSha256": "3951b744f39deeb3857312d822dc575eb5413edd154a5f2e3cf8ff4447239a8f"
+    },
+    "nowon": {
+      "dataDate": "2026-06-16",
+      "fetchedAt": "2026-12-04",
+      "routes": 2,
+      "trips": 49,
+      "timetableSha256": "073b546039cdd3e881b5d8d4048120dee6dd50c39504437598fda535762cc4aa",
+      "geoSha256": "c79e87a06e4127b5e86f78f2e8cd2a10a0ef171dbeeba7fd0962ce1672ee6c9b"
+    },
+    "seongdong": {
+      "dataDate": "2026-02-27",
+      "fetchedAt": "2026-12-04",
+      "routes": 4,
+      "trips": 100,
+      "timetableSha256": "565cd3f45c97d91e25b4f98bc456f6a5c1af19d0b189743f75a07a2d25f22217",
+      "geoSha256": "dddff70a3a15ca2128c27a83f8deb0d9b05505a2ae0fba9e40315b44521fafec"
+    },
+    "yongsan": {
+      "dataDate": "2025-12-26",
+      "fetchedAt": "2026-12-04",
+      "routes": 6,
+      "trips": 46,
+      "timetableSha256": "d56e41bca6e31dbfd3b4fc9646b079e5fc5d150a6296498deea2119218195c16",
+      "geoSha256": "db68aea53d45a88a0c57d6026a407cc1ecf9e902ea22dbfe8c58c22c8f6dfa50"
+    }
+  }
+}
