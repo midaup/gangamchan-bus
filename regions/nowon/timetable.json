@@ -12,7 +12,7 @@
     "center": {"lat": 37.6437, "lon": 127.0697}
   },
   "dataDate": "2026-06-16",
-  "fetchedAt": "2026-12-04",
+  "fetchedAt": "2026-12-30",
   "timezone": "Asia/Seoul",
   "source": {
     "name": "노원구청 노원행복버스 정류장별 상세 시간표(수첩 PDF, 그림) + 누리집 정류장 목록",
@@ -52,7 +52,7 @@
         {"id": "1-17", "seq": 17, "name": "불암산스포츠타운", "shortName": "불암산스포츠타운", "direction": null, "role": "stop", "boardable": true},
         {"id": "1-18", "seq": 18, "name": "중계본동주민센터 맞은편", "shortName": "중계본동주민센터 맞은편", "direction": null, "role": "stop", "boardable": true},
         {"id": "1-19", "seq": 19, "name": "노원문화예술회관 맞은편", "shortName": "노원문화예술회관 맞은편", "direction": null, "role": "stop", "boardable": true},
-        {"id": "1-20", "seq": 20, "name": "동광모자원 맞은편", "shortName": "동광모자원 맞은편", "direction": null, "role": "stop", "boardable": true},
+        {"id": "1-20", "seq": 20, "name": "동광모자원 맞은편. 노원새활용센터", "shortName": "동광모자원 맞은편", "direction": null, "role": "stop", "boardable": true},
         {"id": "1-21", "seq": 21, "name": "중계1동주민센터. 은행사거리", "shortName": "중계1동주민센터", "direction": null, "role": "stop", "boardable": true},
         {"id": "1-22", "seq": 22, "name": "불암산목공예체험장 맞은편. 시립과학관", "shortName": "불암산목공예체험장 맞은편", "direction": null, "role": "stop", "boardable": true},
         {"id": "1-23", "seq": 23, "name": "골마을근린공원. 노원구립점프", "shortName": "골마을근린공원", "direction": null, "role": "stop", "boardable": true},
